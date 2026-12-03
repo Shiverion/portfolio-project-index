@@ -31,7 +31,7 @@
   </samp>
 </p>
 
-<p align="center"><sub>Index reviewed 2026-11-10</sub></p>
+<p align="center"><sub>Index reviewed 2026-12-04</sub></p>
 
 ---
 
@@ -207,6 +207,7 @@ The levels describe what the available artifacts demonstrate. They do **not** gu
 | Project | Level | Public timeline | Evidence of depth | Access |
 | --- | --- | ---: | --- | --- |
 | **EPC Tender Screening MCP** | **4 · Extensive** | 2026-06-08 → 2026-06-08 | Ten domain tools, reviewable orchestration, deterministic evals, evidence traces, and SSRF boundaries | [Repo](https://github.com/Shiverion/epc-tender-screening-mcp-showcase) |
+| **Coding Assistants MCP** | **3 · Substantial** | — | Read-only coding analysis routed to five CLI providers over HTTP/stdio; authenticated Cloud Run gateways, bounded inputs, provider-specific limits, and three-provider concurrency. The feature batch passed 32 server + 3 gateway tests; a separate 35-test concurrency suite passed. Live Codex, Claude Code, and Kimi ran together, while a duplicate Codex call was refused promptly. | [Case study](https://shiverion.com/projects/coding-assistants-mcp) · source private; hosted connector owner-only; no public demo or repository |
 | **Ledgerline: Governed Retail Banking Data Q&A** | **3 · Substantial** | — | Eight certified metrics over synthetic banking data; governed read-only queries show metric definitions, SQL, and trace; 173 automated tests | [Live](https://ledgerline.shiverion.com/) · [Case study](https://shiverion.com/projects/ledgerline) · source private |
 | **SouthCity AI Data Query Assistant** | **3 · Substantial** | 2026-10-22 → 2026-10-27 | Role-scoped Indonesian Text-to-SQL, AST and database read-only controls, 50/50 offline and 10/10 deployed-demo cases; two documented gaps | [Live](https://tanyadata.vercel.app/) · [Repo](https://github.com/Shiverion/techtest) · [Case study](https://shiverion.com/projects/southcity-ai-data-query-assistant) |
 | **Universal Commerce Protocol Agent** | **3 · Substantial** | 2026-01-15 → 2026-01-15 | Federated discovery, live inventory checks, and conversational checkout across three backends | [Repo](https://github.com/Shiverion/ucp-agent) |
@@ -219,7 +220,7 @@ The levels describe what the available artifacts demonstrate. They do **not** gu
 
 | Project | Level | Public timeline | Evidence of depth | Access |
 | --- | --- | ---: | --- | --- |
-| **ITN Ops Dashboard** | **4 · Extensive** | 2026-10-03 → 2026-10-06 | Company-internal EPC operations dashboard spanning eight areas, with viewer-scoped Google Workspace permissions, audited edits and human-reviewed AI; public stakeholder demo runs the same business rules on a fictional company with a Kimi-powered advisor (demo login) | [Repo](https://github.com/Shiverion/itn-ops-dashboard) · [Live demo](https://itnops.shiverion.com) · [Case study](https://shiverion.com/projects/itn-ops-dashboard) · production records and pipeline source private |
+| **ITN Ops Dashboard** | **4 · Extensive** | 2026-10-03 → 2026-10-06 | Company-internal EPC operations dashboard spanning eight areas, with viewer-scoped Google access, audited edits, and human-reviewed AI; its deployed OAuth 2.1 MCP server adds seven viewer-scoped read-only tools and Google-authenticated approval for proposed writes. Live reads, an audit-logged test write, and undo were verified. The public stakeholder demo uses a fictional company with a Kimi-powered advisor (demo login). | [Repo](https://github.com/Shiverion/itn-ops-dashboard) · [Live demo](https://itnops.shiverion.com) · [Case study](https://shiverion.com/projects/itn-ops-dashboard) · production records, MCP source, and knowledge pipeline private |
 | **InterviewMate AI** | **3 · Substantial** | 2026-02-28 → 2026-09-21 | Production-hosted recruiter prototype: batch CV screening (up to 50), scoped invitations, WebRTC voice + text interviews, and cited 0–4 evidence assessments for human review; latest branch adds centralized provider resolution (1,140 tests / 27 suites) | [Repo](https://github.com/Shiverion/interviewmate-ai) · [Live](https://interviewmate-ai.shiverion.com/) |
 | **Case Vault** | **3 · Substantial** | — | Procedural case state, evidence consistency, suspect interrogation, and episodic progression | [Live](https://casevault.shiverion.com/) · [Case study](https://shiverion.com/projects/case-vault) · source private |
 | **Financial Wellness Agent** | **3 · Substantial** | — | Public case study documents a six-agent workflow, receipts, budgets, goals, market data, queues, and cost controls | [Case study](https://shiverion.com/projects/financial-wellness-agent) · source private |
