@@ -69,14 +69,14 @@ Long Context, Dense RAG, and Multi-Stage RAG evaluated on Indonesian Constitutio
 **Evidence:** no statistically significant faithfulness difference was observed between Long Context and Dense RAG on gold evidence in the reported comparison; Dense RAG cost 16–25× less in that setup.<br>
 **Public timeline:** 2026-03-19 → 2026-06-27 · [Repository ↗](https://github.com/Shiverion/VerdictBench-LCvsRAG) · [Paper ↗](https://openreview.net/forum?id=46hzq45LPE)
 
-### 02 / [EPC Tender Screening MCP](https://github.com/Shiverion/epc-tender-screening-mcp-showcase)
+### 02 / [ITN Ops MCP Server](https://shiverion.com/projects/itn-ops-mcp)
 
-`AGENT SYSTEMS` · `LEVEL 4 — EXTENSIVE` · `PUBLIC REPO`
+`AGENT SYSTEMS / OPERATIONS` · `NOT SCORED` · `PRIVATE SOURCE · NO PUBLIC DEMO`
 
-An agent-agnostic MCP server for reviewable EPC tender bid/no-bid screening. Ten tools, deterministic evaluations, explicit evidence traces, dual transports, and SSRF-conscious source search make the operational boundaries inspectable.
+A separate deployed OAuth 2.1 MCP service for ITN operations. Seven viewer-scoped read-only tools query internal registers; proposed writes require Google sign-in and explicit approval, then appear in the audit log. Live reads and a write/audit/undo path were verified. The service source, connector access, and production records remain private; newer delete-and-restore actions are excluded until their live path is verified.
 
-**Evidence:** 10 MCP tools · orchestrated `screen_tender` workflow · deterministic evals · evidence-linked outputs.<br>
-**Public timeline:** 2026-06-08 → 2026-06-08 · [Repository ↗](https://github.com/Shiverion/epc-tender-screening-mcp-showcase)
+**Evidence:** live read, approval-gated write, audit record, and undo checked · seven read-only tools · no adoption or time-saved claim.<br>
+**Case study:** [ITN Ops MCP Server](https://shiverion.com/projects/itn-ops-mcp)
 
 ### 03 / [ITN Ops Dashboard](https://github.com/Shiverion/itn-ops-dashboard)
 
@@ -206,8 +206,8 @@ The levels describe what the available artifacts demonstrate. They do **not** gu
 
 | Project | Level | Public timeline | Evidence of depth | Access |
 | --- | --- | ---: | --- | --- |
-| **EPC Tender Screening MCP** | **4 · Extensive** | 2026-06-08 → 2026-06-08 | Ten domain tools, reviewable orchestration, deterministic evals, evidence traces, and SSRF boundaries | [Repo](https://github.com/Shiverion/epc-tender-screening-mcp-showcase) |
-| **Coding Assistants MCP** | **Not scored** | — | Hosted read-only coding-analysis pilot for five CLI providers, with HTTP/stdio MCP, authenticated gateways, bounded tasks, and three-provider concurrency. The feature batch passed 32 server + 3 gateway tests; a separate 35-test concurrency suite passed. Live Codex, Claude Code, and Kimi calls ran together; calls over about 100 seconds remain unverified. | Source private; hosted connector owner-only; no public demo or repository |
+| **ITN Ops MCP Server** | **Not scored** | — | Deployed OAuth 2.1 service; seven viewer-scoped read-only tools; Google-authenticated approval page; live read/write/audit/undo verification; no adoption claim | [Case study](https://shiverion.com/projects/itn-ops-mcp) · source private · no public demo |
+| **Coding Assistants MCP** | **Not scored** | — | Hosted read-only coding-analysis pilot for five CLI providers, with HTTP/stdio MCP, authenticated gateways, bounded tasks, and three-provider concurrency. The feature batch passed 32 server + 3 gateway tests; a separate 35-test concurrency suite passed. Live Codex, Claude Code, and Kimi calls ran together; calls over about 100 seconds remain unverified. | [Case study](https://shiverion.com/projects/coding-assistants-mcp) · source private · hosted connector owner-only · no public demo or repository |
 | **Ledgerline: Governed Retail Banking Data Q&A** | **3 · Substantial** | — | Eight certified metrics over synthetic banking data; governed read-only queries show metric definitions, SQL, and trace; 173 automated tests | [Live](https://ledgerline.shiverion.com/) · [Case study](https://shiverion.com/projects/ledgerline) · source private |
 | **SouthCity AI Data Query Assistant** | **3 · Substantial** | 2026-10-22 → 2026-10-27 | Role-scoped Indonesian Text-to-SQL, AST and database read-only controls, 50/50 offline and 10/10 deployed-demo cases; two documented gaps | [Live](https://tanyadata.vercel.app/) · [Repo](https://github.com/Shiverion/techtest) · [Case study](https://shiverion.com/projects/southcity-ai-data-query-assistant) |
 | **Universal Commerce Protocol Agent** | **3 · Substantial** | 2026-01-15 → 2026-01-15 | Federated discovery, live inventory checks, and conversational checkout across three backends | [Repo](https://github.com/Shiverion/ucp-agent) |
@@ -220,7 +220,7 @@ The levels describe what the available artifacts demonstrate. They do **not** gu
 
 | Project | Level | Public timeline | Evidence of depth | Access |
 | --- | --- | ---: | --- | --- |
-| **ITN Ops Dashboard** | **4 · Extensive** | 2026-10-03 → 2026-10-06 | Company-internal EPC operations dashboard spanning eight areas, with viewer-scoped Google access, audited edits, and human-reviewed AI; its deployed OAuth 2.1 MCP server adds seven viewer-scoped read-only tools and Google-authenticated approval for proposed writes. Live reads, an audit-logged test write, and undo were verified. The public stakeholder demo uses a fictional company with a Kimi-powered advisor (demo login). | [Repo](https://github.com/Shiverion/itn-ops-dashboard) · [Live demo](https://itnops.shiverion.com) · [Case study](https://shiverion.com/projects/itn-ops-dashboard) · production records, MCP source, and knowledge pipeline private |
+| **ITN Ops Dashboard** | **4 · Extensive** | 2026-10-03 → 2026-10-06 | Company-internal EPC operations dashboard spanning eight areas, with viewer-scoped Google access, audited edits, and human-reviewed AI. The public stakeholder demo uses a fictional company with a Kimi-powered advisor (demo login). | [Repo](https://github.com/Shiverion/itn-ops-dashboard) · [Live demo](https://itnops.shiverion.com) · [Case study](https://shiverion.com/projects/itn-ops-dashboard) · production records and knowledge pipeline private |
 | **InterviewMate AI** | **3 · Substantial** | 2026-02-28 → 2026-09-21 | Production-hosted recruiter prototype: batch CV screening (up to 50), scoped invitations, WebRTC voice + text interviews, and cited 0–4 evidence assessments for human review; latest branch adds centralized provider resolution (1,140 tests / 27 suites) | [Repo](https://github.com/Shiverion/interviewmate-ai) · [Live](https://interviewmate-ai.shiverion.com/) |
 | **Case Vault** | **3 · Substantial** | — | Procedural case state, evidence consistency, suspect interrogation, and episodic progression | [Live](https://casevault.shiverion.com/) · [Case study](https://shiverion.com/projects/case-vault) · source private |
 | **Financial Wellness Agent** | **3 · Substantial** | — | Public case study documents a six-agent workflow, receipts, budgets, goals, market data, queues, and cost controls | [Case study](https://shiverion.com/projects/financial-wellness-agent) · source private |
@@ -262,7 +262,7 @@ These projects remain part of the record. They appear after the deeper work beca
 
 | Work | Level | Public timeline | Context |
 | --- | --- | ---: | --- |
-| **PT Internasional Teknik Nusantara website and internal AI systems** | **Not scored** | — | Leads AI-enabled transformation through an internal-knowledge business dashboard, a unified ERP/project intelligence view, and human-reviewed AI workflows for finance reporting, tax processes, project analysis, consulting, and document work. Internal systems and company data are private. The EPC tender intelligence work has a [public MCP showcase](https://github.com/Shiverion/epc-tender-screening-mcp-showcase). |
+| **PT Internasional Teknik Nusantara website and internal AI systems** | **Not scored** | — | Leads AI-enabled transformation through an internal-knowledge business dashboard, a unified ERP/project intelligence view, and human-reviewed AI workflows for finance reporting, tax processes, project analysis, consulting, and document work. ITN Ops MCP is a separate internal OAuth 2.1 connector with viewer-scoped reads and approval-gated writes; its source and production records are private. |
 
 ## Certifications
 
