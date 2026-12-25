@@ -15,7 +15,7 @@
   <a href="https://github.com/Shiverion"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-SHIVERION-0B1220?style=for-the-badge&amp;logo=github&amp;logoColor=F8FAFC"></a>
   <a href="https://www.linkedin.com/in/izzulhaq-iqbal/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-CONNECT-0B1220?style=for-the-badge&amp;logo=linkedin&amp;logoColor=60A5FA"></a>
   <a href="https://medium.com/@miqbal.izzulhaq"><img alt="Medium" src="https://img.shields.io/badge/MEDIUM-READ-0B1220?style=for-the-badge&amp;logo=medium&amp;logoColor=F8FAFC"></a>
-  <a href="https://openreview.net/forum?id=46hzq45LPE"><img alt="OpenReview paper" src="https://img.shields.io/badge/OPENREVIEW-PAPER-0B1220?style=for-the-badge&amp;logo=openreview&amp;logoColor=A78BFA"></a>
+  <a href="https://openreview.net/forum?id=46hzq45LPE"><img alt="VerdictBench preprint on OpenReview" src="https://img.shields.io/badge/OPENREVIEW-PREPRINT-0B1220?style=for-the-badge&amp;logo=openreview&amp;logoColor=A78BFA"></a>
   <a href="https://orcid.org/0009-0009-6482-1899"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0009--6482--1899-0B1220?style=for-the-badge&amp;logo=orcid&amp;logoColor=A6CE39"></a>
 </p>
 
@@ -31,7 +31,7 @@
   </samp>
 </p>
 
-<p align="center"><sub>Index reviewed 2026-12-04</sub></p>
+<p align="center"><sub>Index reviewed 2026-12-25</sub></p>
 
 ---
 
@@ -46,7 +46,7 @@ My work ranges from Indonesian legal-document research and bioinformatics eviden
 | Measured outcome | Where it comes from |
 | ---: | --- |
 | **300 human-reviewed QA pairs** | [VerdictBench](https://github.com/Shiverion/VerdictBench-LCvsRAG) |
-| **16–25× lower cost** for Dense RAG in the evaluated setup | [VerdictBench paper](https://openreview.net/forum?id=46hzq45LPE) |
+| **16–25× lower cost** for Dense RAG in the evaluated setup | [VerdictBench preprint](https://openreview.net/forum?id=46hzq45LPE) |
 | **33,983 rows audited · 224 cross-condition genes** | [T-cell Evidence Workbench](https://github.com/Shiverion/t-cell-evidence-workbench) |
 | **40% → 73.5% valid SQL** after QLoRA fine-tuning | [Text2SQL fine-tuning](https://github.com/Shiverion/text2sql-finetuning) |
 | **98% less memory · up to 100× faster** under benchmarked workloads | [Dataframe benchmark case study](https://shiverion.com/projects/dataframe-benchmark) |
@@ -67,7 +67,7 @@ These projects lead because their artifacts expose either the judgment behind an
 Long Context, Dense RAG, and Multi-Stage RAG evaluated on Indonesian Constitutional Court verdicts. The work contributes a 50-verdict, 300-question human-reviewed benchmark and reports quality, cost, and failure behavior rather than treating retrieval architecture as a foregone conclusion.
 
 **Evidence:** no statistically significant faithfulness difference was observed between Long Context and Dense RAG on gold evidence in the reported comparison; Dense RAG cost 16–25× less in that setup.<br>
-**Public timeline:** 2026-03-19 → 2026-06-27 · [Repository ↗](https://github.com/Shiverion/VerdictBench-LCvsRAG) · [Paper ↗](https://openreview.net/forum?id=46hzq45LPE)
+**Public timeline:** 2026-03-19 → 2026-06-27 · [Repository ↗](https://github.com/Shiverion/VerdictBench-LCvsRAG) · [Preprint ↗](https://openreview.net/forum?id=46hzq45LPE) · [Zenodo ↗](https://zenodo.org/records/21002726)
 
 ### 02 / [ITN Ops MCP Server](https://shiverion.com/projects/itn-ops-mcp)
 
@@ -182,7 +182,7 @@ The levels describe what the available artifacts demonstrate. They do **not** gu
 
 | Project | Level | Public timeline | Evidence of depth | Access |
 | --- | --- | ---: | --- | --- |
-| **VerdictBench** | **4 · Extensive** | 2026-03-19 → 2026-06-27 | 300 human-reviewed legal QA pairs; comparative evaluation; cost and failure analysis | [Repo](https://github.com/Shiverion/VerdictBench-LCvsRAG) · [Paper](https://openreview.net/forum?id=46hzq45LPE) |
+| **VerdictBench** | **4 · Extensive** | 2026-03-19 → 2026-06-27 | 300 human-reviewed legal QA pairs; comparative evaluation; cost and failure analysis | [Repo](https://github.com/Shiverion/VerdictBench-LCvsRAG) · [Preprint](https://openreview.net/forum?id=46hzq45LPE) |
 | **Self-Care or Tone-Deaf? Beyond Sentiment in 5,832 YouTube Comments** | **3 · Substantial** | — | 5,832 source comments; 300-comment date-blinded LLM sample; critical labels rose 8.3%→75.2% while strict source engagement stayed 8.3%→8.4%; weak agreement, no human validation, and non-causal limits | [Case study](https://shiverion.com/projects/beyond-sentiment-youtube-study) · [Medium article](https://shiverion.medium.com/when-a-self-care-video-meets-a-national-crisis-what-happens-to-context-5b0b02b6ee47) · source private |
 | **T-cell Evidence Workbench** | **4 · Extensive** | 2026-07-29 → 2026-07-29 | Registered source-QC contract, 33,983 audited rows, decomposable ranking, evidence graphs, robustness analysis, and artifact provenance | [Video](https://drive.google.com/file/d/1c9wvq_Cp6V_RtU8KsLnrK1jHoRi_1T8e/view) · [Live](https://tcell-evidence.shiverion.com/) · [Repo](https://github.com/Shiverion/t-cell-evidence-workbench) · [Case study](https://shiverion.com/projects/t-cell-evidence-workbench) |
 | **Indonesia Wildfire Analysis** | **4 · Extensive** | 2026-08-23 → 2026-08-29 | Frozen registrations, exact matched opportunity sets, deterministic gates, registered sensitivities, and explicit causal limits | [Live evidence report](https://fire-research.shiverion.com) · [Repo](https://github.com/Shiverion/indonesia-wildfire-analysis) |
@@ -212,7 +212,7 @@ The levels describe what the available artifacts demonstrate. They do **not** gu
 | **SouthCity AI Data Query Assistant** | **3 · Substantial** | 2026-10-22 → 2026-10-27 | Role-scoped Indonesian Text-to-SQL, AST and database read-only controls, 50/50 offline and 10/10 deployed-demo cases; two documented gaps | [Live](https://tanyadata.vercel.app/) · [Repo](https://github.com/Shiverion/techtest) · [Case study](https://shiverion.com/projects/southcity-ai-data-query-assistant) |
 | **Universal Commerce Protocol Agent** | **3 · Substantial** | 2026-01-15 → 2026-01-15 | Federated discovery, live inventory checks, and conversational checkout across three backends | [Repo](https://github.com/Shiverion/ucp-agent) |
 | **ProcureMind** | **2 · Focused** | 2026-01-20 → 2026-01-30 | Multi-stage RFQ parsing, product search, quote comparison, and response drafting | [Repo](https://github.com/Shiverion/ProcureMind) · [Live](https://procuremind.streamlit.app/) |
-| **Cybersecurity Analyzer Agent** | **2 · Focused** | 2025-11-26 → 2025-12-03 | Semgrep-backed Python analysis with an agent explanation layer and container deployment | [Repo](https://github.com/Shiverion/cybersecurity-agent) · [Case study](https://shiverion.com/projects/cybersecurity-analyzer) |
+| **Cybersecurity Analyzer Agent** | **2 · Focused** | 2025-11-26 → 2025-12-03 | Semgrep-backed Python analysis with an agent explanation layer. It was deployed on Azure Container Apps and Google Cloud Run and is no longer hosted; the code is public. | [Repo](https://github.com/Shiverion/cybersecurity-agent) · [Case study](https://shiverion.com/projects/cybersecurity-analyzer) |
 | **Trader Agent Simulator** | **1 · Exploratory** | — | Trade/rebalance agent loop, researcher agent, async multi-server handling, and multi-provider support | [Case study](https://shiverion.com/projects/trader-agent-simulator) · source private |
 | **Indonesian Parliament Activity Chatbot** | **1 · Exploratory** | — | SQL-grounded natural-language access to member activity and agenda data | [Case study](https://shiverion.com/projects/parliament-chatbot) · source private |
 
@@ -223,10 +223,10 @@ The levels describe what the available artifacts demonstrate. They do **not** gu
 | **ITN Ops Dashboard** | **4 · Extensive** | 2026-10-03 → 2026-10-06 | Company-internal EPC operations dashboard spanning eight areas, with viewer-scoped Google access, audited edits, and human-reviewed AI. The public stakeholder demo uses a fictional company with a Kimi-powered advisor (demo login). | [Repo](https://github.com/Shiverion/itn-ops-dashboard) · [Live demo](https://itnops.shiverion.com) · [Case study](https://shiverion.com/projects/itn-ops-dashboard) · production records and knowledge pipeline private |
 | **InterviewMate AI** | **3 · Substantial** | 2026-02-28 → 2026-09-21 | Production-hosted recruiter prototype: batch CV screening (up to 50), scoped invitations, WebRTC voice + text interviews, and cited 0–4 evidence assessments for human review; latest branch adds centralized provider resolution (1,140 tests / 27 suites) | [Repo](https://github.com/Shiverion/interviewmate-ai) · [Live](https://interviewmate-ai.shiverion.com/) |
 | **Case Vault** | **3 · Substantial** | — | Procedural case state, evidence consistency, suspect interrogation, and episodic progression | [Live](https://casevault.shiverion.com/) · [Case study](https://shiverion.com/projects/case-vault) · source private |
-| **Financial Wellness Agent** | **3 · Substantial** | — | Public case study documents a six-agent workflow, receipts, budgets, goals, market data, queues, and cost controls | [Case study](https://shiverion.com/projects/financial-wellness-agent) · source private |
+| **Financial Wellness Agent** | **3 · Substantial** | — | Public case study documents a six-agent workflow, receipts, budgets, goals, market data, queues, and cost controls. It ran on Google Cloud Run and is no longer hosted. | [Case study](https://shiverion.com/projects/financial-wellness-agent) · source private |
 | **Distill / Paprika** | **2 · Focused** | — | Seven structured outputs, native paper input, interactive study modes, auth, persistence, and quotas | [Live](https://distill.shiverion.com) · [Case study](https://shiverion.com/projects/paprika) · source private |
 | **PRD Generator** | **2 · Focused** | — | Structured generation, Markdown editing, BYOK handling, and client-side AST-to-PDF export | [Live](https://prdgenerator.shiverion.com/) · [Case study](https://shiverion.com/projects/prd-generator) · source private |
-| **Meeting Summarizer** | **1 · Exploratory** | 2025-12-07 → 2025-12-07 | Transcription-to-summary pipeline with auth, PDF output, Cloud Run, Docker, and CI/CD | [Repo](https://github.com/Shiverion/meeting-summarizer) · [Case study](https://shiverion.com/projects/meeting-summarizer) |
+| **Meeting Summarizer** | **1 · Exploratory** | 2025-12-07 → 2025-12-07 | Transcription-to-summary pipeline with auth, PDF output, Cloud Run, Docker, and CI/CD. It is no longer hosted; the code is public. | [Repo](https://github.com/Shiverion/meeting-summarizer) · [Case study](https://shiverion.com/projects/meeting-summarizer) |
 | **Career Digital Twin** | **1 · Exploratory** | 2025-08-05 → 2025-08-07 | Resume-grounded RAG assistant deployed as an interactive professional profile | [Repo](https://github.com/Shiverion/Resume-chatbot-with-RAG) · [Live](https://huggingface.co/spaces/Shiverion/career_conversations) |
 
 ### Human-centered software
